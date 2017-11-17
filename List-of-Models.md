@@ -6,7 +6,7 @@ Read more in the [User Guide](http://scikit-learn.org/stable/modules/generated/s
 
 We will use its implementation on the class LogisticRegressionthe contained in the package sklearn. This implementation can fit binary, One-vs- Rest, or multinomial logistic regression with optional L2 or L1 regularization.
 #### Parameters
-Our model will optomize the following paramenters of the model:
+Our model will optomize the following paramenters:
 * Penalty : str, ‘l1’ or ‘l2’. Used to specify the norm used in the penalization.
 * C : positive float. Inverse of regularization strength.
 
