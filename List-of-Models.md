@@ -13,3 +13,7 @@ Our model will optomize the following paramenters:
 ## XGboost
 
 ## Random forest classifier
+A random forest is a meta estimator that fits a number of decision tree classifiers on various sub-samples of the dataset and use averaging to improve the predictive accuracy and control over-fitting. The sub-sample size is always the same as the original input sample size but the samples are drawn with replacement if bootstrap=True 
+
+#### Parameters
+* n_estimators : integer, The number of trees in the forest.
