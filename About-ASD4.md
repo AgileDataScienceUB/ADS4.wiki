@@ -2,4 +2,4 @@ A major problem in high employee attrition is its cost to an organization. Job p
 
 ASD4 is born as a university project, under the supervision of Prof. Eloi Puertas (Universitat de Barcelona). It is a web analytics platform whose goal is to help companies to uncover the factors that lead to employee attrition. Its main goal is to try to understand which are the employees which are more likely to leave.
 
-It is built upon modern and robust technologies, such as Python, Node.js and HTML5/CSS3. These programming languages let you work quickly and integrate systems more effectively
+It is built upon modern and robust technologies, such as [Python](https://www.python.org/), [Node.js](https://nodejs.org/) and [HTML5](https://www.w3.org/TR/html5/)/[CSS3](https://www.w3.org/Style/CSS/). These programming languages let you work quickly and integrate systems more effectively.
