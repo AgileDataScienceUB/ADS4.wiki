@@ -4,7 +4,7 @@ This wiki is the main source of documentation for _developers_ working with (or 
 
 ## Quick navigation
 
-| [About ASD4](about-ASD4) | About the authors | Setup guide | Technical Documentation(technical-documentation) |
+| [About ASD4](about-ASD4) | About the authors | Setup guide | [Technical Documentation](technical-documentation) |
 |--------------------------|-------------------|-------------|-------------------------|
 | [[/images/help.png]] | [[/images/users.png]] | [[/images/tools.png]] | [[/images/database.png]] |
 | Introducing ASD4: why we build it and what it does | Introducing the authors: who we are | A step-by-step guide to running ASD4 | Detailed technical documentation on ASD4 and its sub-systems |
