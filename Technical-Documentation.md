@@ -3,5 +3,5 @@ Our product is still a prototype, thus it's features are changing very quickly, 
 
 ## Analysis documentation
 During the analysis activities that we performed during the first spring, we produced some documents that can be useful for our future work:
-* [List of models](List-of-Models)
 * [About the data sets](About-the-data-sets)
+* [List of models](List-of-Models)
