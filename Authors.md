@@ -1,4 +1,3 @@
-##Authors
 
 * María Aragón
 * Riccardo Bucco
