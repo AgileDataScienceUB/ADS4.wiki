@@ -1,4 +1,4 @@
-Starting from two distinct csv files containing data of the domain we're analyzing, we've decided to keep the following features:
+Starting from three distinct csv files containing data of the domain we're analyzing, we've decided to keep the following features:
   - **EmployeeID**: Integer identifying an employee
   - **record id**: Integer identifying a unique row of our final dataset
   - **hire date**: Date of hire of the employee
