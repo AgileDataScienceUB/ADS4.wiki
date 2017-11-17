@@ -1,4 +1,4 @@
 
 #### Analysis Documentation
 
-[List of models](list-models)
+[List of models](List of Models)
