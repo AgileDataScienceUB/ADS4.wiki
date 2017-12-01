@@ -12,3 +12,9 @@ A lot of strategies are feasible for this purpose:
 - using a discretization approach
 - using a mapping function on the categorical attributes
 - using an hash function on the categorical attributes
+
+## Categorical data treatment ##
+
+Instead of using the well known one-hot encoding approach, our model follows the following strategy. If a categorical feature _F_ has only two unique values we remplace it by a boolean feature. If it takes categories _x_1, ...,x_m_ with _m > 2_ we substitute each categorie _x_i_ by the mean of target value condicioned by _F_=x_m.
+
+For example, imagine that we have a feature _Job_ that takes categories _analist, domain and engineer_. We would substitue each row that takes the category _analist_ for the mean of the target value conditioned that its _Job =analist_
