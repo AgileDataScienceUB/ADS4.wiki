@@ -5,11 +5,11 @@ The tasks of data preparation is to use information in order to reduce the dimen
   - **using data segmentation** and using the values of the objects of each segment for calculating the statistical measures used for missing value substitution
   - **using a supervised approach and trasforming the problem into a classification/regression one** to establish a value to update a missing value(e.g. using a naive bayes classifier and using probability for each possible value of the attribute that is missing).
 
-The approach we will take is the following. 
+The approach we will take is the following:
 
-If the missing value is in the training set, we will substitute a missing value from the row _i_ and feature _j_ by the mean of the feature _j_ conditioned to the target value  of the row _i_. This means that if we have a missing value where the target value of the same row is 1. We will introduce the mean of that feature of all rows that have target value equal to 1.
+If the missing value is in the training set, we will substitute a missing value from the row _i_ and feature _j_ by the mean of the feature _j_ conditioned to the target value  of the row _i_. This is, if we have a missing value where the target value of the same row is 1 we will fill the missing value by the the mean of that feature of all rows that have target value equal to 1.
 
-If the missing value is in the test set, we will simply substiute a missing value from the feature _j_ by the mean of the feature _j_.
+If the missing value is in the test set, we will simply  fill the missing values from a feature _j_ by the mean of the feature _j_.
 
 
 For what concerns outlier detection, it's not straightforward the same definition of an outlier.
