@@ -8,3 +8,4 @@ During the analysis activities that we performed during the first spring, we pro
 * [Data cleaning](Data-cleaning)
 * [Data transformation](Data-transformation)
 * [List of models](List-of-Models)
+* [Data visualization](Data-visualization)
