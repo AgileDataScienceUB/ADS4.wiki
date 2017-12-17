@@ -9,6 +9,7 @@ Starting from three distinct csv files containing data of the domain we're analy
   - **target**: boolean expressing our class value. It can assume value 1 if an employee is likely to leave, 0 otherwise.
   - **other target fields**: list of other fields related to our target value.
   - **job title**: String saying the role of the employee in the organization.
+  - **salary**: Monthly income of an employee
   - **Special field types**: optional
 
 These features have been decided using domain knowledge, and properly analyzing the two original datasets, using a data driven approach and an analysis driven approach mixed, as common in data warehouses design.
